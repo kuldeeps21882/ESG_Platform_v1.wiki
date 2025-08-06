@@ -1,4 +1,12 @@
-Welcome to the ESG_Platform_v1 wiki!
+# Welcome to the ESG_Platform_v1 wiki!
 
-AWS AI-DLC Developer Day
+## AWS AI-DLC Developer Day
+
+### Workshop Group 1
+https://catalog.us-east-1.prod.workshops.aws/join?access-code=77c9-01435d-99
+
+### Workshop Group 2
+
+
+### Github URL
 
