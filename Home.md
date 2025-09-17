@@ -3,7 +3,7 @@
 ## AWS AI-DLC Developer Day
 
 ### Workshop Group 1
-https://catalog.us-east-1.prod.workshops.aws/join?access-code=77c9-01435d-99
+https://catalog.us-east-1.prod.workshops.aws/join?access-code=6402-003490-b3
 
 ### Workshop Group 2
 https://catalog.us-east-1.prod.workshops.aws/join?access-code=e5c8-0da17f-ed
