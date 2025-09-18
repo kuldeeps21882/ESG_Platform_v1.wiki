@@ -6,7 +6,7 @@
 https://catalog.us-east-1.prod.workshops.aws/join?access-code=6402-003490-b3
 
 ### Workshop Group 2
-https://catalog.us-east-1.prod.workshops.aws/join?access-code=e5c8-0da17f-ed
+https://catalog.us-east-1.prod.workshops.aws/join?access-code=21ed-006905-cd
 
 ### Github URL
 https://github.com/kuldeeps21882/ESG_Platform_v1.git
